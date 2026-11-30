@@ -1,0 +1,6 @@
+{
+  "name": "hand-2-hand-api",
+  "private": true,
+  "type": "module",
+  "description": "Lambda API for Hand-2-Hand. Uses the AWS SDK v3 bundled in the Lambda Node.js runtime, so it has no dependencies to install."
+}

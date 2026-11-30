@@ -1,0 +1,9 @@
+node_modules
+dist
+.env.local
+*.log
+# Holds the coordinator code and token-signing secret. Never commit.
+deploy.secrets.json
+.build
+# Your AWS account ID and resource IDs. Kept local; deploy recreates it if missing.
+deploy.config.json

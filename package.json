@@ -1,0 +1,22 @@
+{
+  "name": "hand-2-hand",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hand-2-Hand: anonymous, code-based sharing of learning resources between students.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && node scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.4.0"
+  }
+}
