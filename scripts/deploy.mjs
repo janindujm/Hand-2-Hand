@@ -14,7 +14,7 @@
 //   Frontend
 //     - private S3 bucket + CloudFront (HTTPS), /api/* routed to the API
 //
-// Resource IDs are saved in deploy.config.json (safe to commit).
+// Resource IDs are saved in deploy.config.json (gitignored: contains the AWS account ID).
 // Secrets are saved in deploy.secrets.json (gitignored).
 //
 // Settings (environment variables, optional):

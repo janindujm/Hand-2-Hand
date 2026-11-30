@@ -52,7 +52,7 @@ npm run deploy   # build + deploy everything to AWS
 - S3 bucket
 - CloudFront distribution, with the `/api/*` route
 
-Resource IDs are saved in `deploy.config.json`. Requires the AWS CLI signed in (`aws configure`).
+Resource IDs are saved in `deploy.config.json`, and secrets in `deploy.secrets.json`. Both files are gitignored, so keep them on the machine you deploy from. Without them, a deploy creates a fresh set of resources. Requires the AWS CLI signed in (`aws configure`).
 
 ## Settings
 
